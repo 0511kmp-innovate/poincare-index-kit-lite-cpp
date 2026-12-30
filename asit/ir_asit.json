@@ -1,0 +1,16 @@
+{
+  "asitVersion": "0.8",
+  "permanentId": "004-poincar-hyperbolic-hierarchy-index",
+  "repoNumber": 4,
+  "stack": "cpp",
+  "edition": "lite",
+  "pipelineStages": [
+    "Embedding validation",
+    "Poincaré projection",
+    "distance kernel",
+    "hierarchy index/search"
+  ],
+  "verificationStrategy": "Numerical edge cases; reference distances; recall/latency benchmarks",
+  "dagAcyclic": true,
+  "invariant": "IncorrectReuse == 0"
+}
